@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#6b655c">
+<meta name="theme-color" content="#6e2532">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Portal">
 <link rel="apple-touch-icon" href="icon-bg-180.png">
 <link rel="icon" type="image/png" href="icon-bg-192.png">
-<link rel="manifest" href="manifest.json?v=5">
+<link rel="manifest" href="manifest.json?v=6">
 <title>Danışan Portalı</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,10 +19,10 @@
 /* VOICE everyday-professional, calm and warm: a private practice's own portal for its clients
    IDEA the practice's appointment book: day pages with hanging times, and one personal file per client
    PICTURE the working app itself: request cards, the agenda with large hanging times, the slot picker
-   COLOUR warm beige ground, stone-grey band, sand panels, taupe for the action that matters
+   COLOUR white ground, burgundy band, faint rose panels, burgundy for the action that matters
    TYPE Outfit for headings and figures + Inter for text
    LAYOUT plum band with name and tabs; content up to 1120px, two columns above 900px, one column on phones */
-:root{color-scheme:light dark;--bg:light-dark(#f5f1ea,#1c1b19);--ink:light-dark(#2b2925,#ece6da);--muted:light-dark(#6b665d,#a9a397);--band:light-dark(#6b655c,#38342f);--bandink:#faf6ef;--gold:#efe3cc;--soft:light-dark(#ebe5da,#26241f);--line:light-dark(#d9d0c2,#3d3933);--acc:light-dark(#b3a287,#bfae92);--acctext:light-dark(#75654d,#cdbb9c);--accink:#2b2925;--ok:light-dark(#2c7a57,#6fd3a5);--warn:light-dark(#a2561a,#f0a868);--bad:light-dark(#b3261e,#ff8a80)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#171213);--ink:light-dark(#2a1d20,#f3e9ea);--muted:light-dark(#6f6164,#b3a3a6);--band:light-dark(#6e2532,#4a1c25);--bandink:#ffffff;--gold:#f7e6e9;--soft:light-dark(#f8f0f1,#221a1c);--line:light-dark(#ecdcdf,#3e2a2f);--acc:light-dark(#7d2a39,#d98d9a);--acctext:light-dark(#7d2a39,#e4a3ae);--accink:light-dark(#ffffff,#1f1214);--ok:light-dark(#2c7a57,#6fd3a5);--warn:light-dark(#a2561a,#f0a868);--bad:light-dark(#b3261e,#ff8a80)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -33,7 +33,7 @@ h3{font-size:18px}
 p{margin:0 0 8px}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
-.demo{background:light-dark(#efe6d6,#332e26);color:var(--ink);font-size:14px}
+.demo{background:light-dark(#f6e7ea,#3a2228);color:var(--ink);font-size:14px}
 .demo .wrap{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-block:8px}
 .top{background:var(--band);color:var(--bandink);padding-top:env(safe-area-inset-top,0px)}
 .top .wrap{padding-block:22px 0}
@@ -48,6 +48,7 @@ a{color:inherit}
 .tabs button[aria-current=true]{background:var(--bg);color:var(--ink);opacity:1}
 .tabs button:focus-visible{outline:2px solid var(--acctext);outline-offset:-2px}
 .badge{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:10px;background:var(--acc);color:var(--accink);font-size:12px;line-height:20px;text-align:center}
+.tabs button:not([aria-current=true]) .badge{background:var(--bandink);color:var(--band)}
 main{padding-block:24px calc(64px + env(safe-area-inset-bottom,0px))}
 .seg{display:flex;gap:6px;margin:6px 0 16px}
 .seg button{flex:1}
